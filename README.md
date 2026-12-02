@@ -58,4 +58,22 @@ flutter run                     # emulador Android usa http://10.0.2.2:8000 auto
 
 **Testes:** `python manage.py test api` (backend) e `flutter test` (app).
 
+## Deploy no Railway
+
+O backend está pronto para o Railway (`backend/Procfile`): a cada deploy ele roda
+`migrate`, `importar_filmes`, `collectstatic` e sobe o `gunicorn`.
+
+1. No Railway: **New Project → Deploy from GitHub repo** e escolha este repositório.
+2. Em **Settings → Source → Root Directory**, coloque `backend`.
+3. Em **Variables**, defina `SECRET_KEY` (um valor aleatório) e `DEBUG=False`.
+4. (Recomendado) **+ New → Database → PostgreSQL** e, nas variáveis do serviço,
+   adicione `DATABASE_URL=${{Postgres.DATABASE_URL}}`. Sem isso o SQLite é apagado a cada deploy.
+5. Em **Settings → Networking → Generate Domain** para obter a URL pública.
+
+App apontando para a API publicada:
+
+```powershell
+flutter run -d chrome --dart-define=API_URL=https://<seu-app>.up.railway.app
+```
+
 O passo a passo detalhado está em [RELATORIO.md](RELATORIO.md).

@@ -70,7 +70,16 @@ O backend está pronto para o Railway (`backend/Procfile`): a cada deploy ele ro
    adicione `DATABASE_URL=${{Postgres.DATABASE_URL}}`. Sem isso o SQLite é apagado a cada deploy.
 5. Em **Settings → Networking → Generate Domain** para obter a URL pública.
 
-App apontando para a API publicada:
+**Site:** o Django também serve a versão web do app na raiz (`/`), a partir de
+`backend/frontend/`. Depois de mudar o código do app, gere e copie o build de novo:
+
+```powershell
+cd app
+flutter build web --release
+Remove-Item -Recurse -Force ..\backend\frontend; Copy-Item -Recurse build\web ..\backend\frontend
+```
+
+App rodando localmente, apontando para a API publicada:
 
 ```powershell
 flutter run -d chrome --dart-define=API_URL=https://<seu-app>.up.railway.app

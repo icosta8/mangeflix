@@ -140,6 +140,11 @@ USE_TZ = True
 
 STATIC_URL = 'static/'
 STATIC_ROOT = BASE_DIR / 'staticfiles'  # destino do collectstatic (servido pelo WhiteNoise)
+
+# Site: build web do Flutter (gerado com `flutter build web`) servido na raiz "/".
+# As rotas /api/ e /admin/ continuam sendo atendidas pelo Django.
+WHITENOISE_ROOT = BASE_DIR / 'frontend'
+WHITENOISE_INDEX_FILE = True
 STORAGES = {
     'default': {'BACKEND': 'django.core.files.storage.FileSystemStorage'},
     'staticfiles': {'BACKEND': 'whitenoise.storage.CompressedManifestStaticFilesStorage'},

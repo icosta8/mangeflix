@@ -43,7 +43,7 @@ python -m venv venv
 .\venv\Scripts\activate
 pip install -r requirements.txt
 python manage.py migrate
-python manage.py importar_filmes        # carrega os 7 filmes no SQLite
+python manage.py importar_filmes        # carrega os 10 filmes no banco
 python manage.py runserver 0.0.0.0:8000
 ```
 

@@ -1,51 +1,72 @@
 [
-    {
-      "nome": "A Viagem de Chihiro",
-      "imagem": "https://br.web.img3.acsta.net/pictures/210/527/21052756_20131024195513383.jpg",
-      "duração": "2 horas",
-      "ano de lançamento": "2004",
-      "nota": "5"
-    },
-    {
-      "nome": "Ponyo",
-      "imagem": "https://m.media-amazon.com/images/I/61ry7KsRfIS._AC_SL1000_.jpg",
-      "duração": "2.3 horas",
-      "ano de lançamento": "2006",
-      "nota": "3"
-    },  
-    {
-      "nome": "Homem de ferro 3",
-      "imagem": "https://prod-ripcut-delivery.disney-plus.net/v1/variant/disney/C0BA59D770EDF31BD282925F3C7D69A0A9F404CBBC44BE12A7BB310412C42FC7/scale?width=1200&aspectRatio=1.78&format=webp",
-      "duração": "3 horas",
-      "ano de lançamento": "2015",
-      "nota": "5"
-    },  
-    {
-       "nome": "Vingadores",
-      "imagem": "https://br.web.img3.acsta.net/c_310_420/medias/nmedia/18/89/43/82/20052140.jpg",
-      "duração": "3 horas",
-      "ano de lançamento": "2012",
-      "nota": "5"
-    },  
-    {
-      "nome": "Eu sou o Rocky",
-      "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/eu-sou-o-rocky/95f4371b-f598-41f3-a856-37dcff07c18a.webp",
-      "duração": "2,8 horas",
-      "ano de lançamento": "2026",
-      "nota": "5"
-    },  
-    {
-      "nome": "A Forja",
-      "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjPPkghzoLA4691JFOnB1ep4Mt4C_EG6cuLdD-cDJDEQ&s",
-      "duração": "2 horas",
-      "ano de lançamento": "2024",
-      "nota": "5"
-    },
-    {
-       "nome": "Velozes e Furiosos 10",
-      "imagem": "https://br.web.img2.acsta.net/pictures/23/05/16/22/53/0156803.jpg",
-      "duração": "3 horas",
-      "ano de lançamento": "2023",
-      "nota": "5"
-    }
-  ]
+  {
+    "nome": "A Ilha do Medo",
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/7/76/Shutterislandposter.jpg",
+    "duração": "2h 18min",
+    "ano de lançamento": "2010",
+    "nota": "4.5"
+  },
+  {
+    "nome": "Interestelar",
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/b/bc/Interstellar_film_poster.jpg",
+    "duração": "2h 49min",
+    "ano de lançamento": "2014",
+    "nota": "5"
+  },
+  {
+    "nome": "A Origem",
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/2/2e/Inception_(2010)_theatrical_poster.jpg",
+    "duração": "2h 28min",
+    "ano de lançamento": "2010",
+    "nota": "4.5"
+  },
+  {
+    "nome": "Clube da Luta",
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/f/fc/Fight_Club_poster.jpg",
+    "duração": "2h 19min",
+    "ano de lançamento": "1999",
+    "nota": "4.5"
+  },
+  {
+    "nome": "Cidade de Deus",
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/1/10/CidadedeDeus.jpg",
+    "duração": "2h 10min",
+    "ano de lançamento": "2002",
+    "nota": "5"
+  },
+  {
+    "nome": "Tropa de Elite",
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/d/d7/Elite_Squad.png",
+    "duração": "1h 55min",
+    "ano de lançamento": "2007",
+    "nota": "4.5"
+  },
+  {
+    "nome": "O Auto da Compadecida",
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/d/d1/O_Auto_da_Compadecida.jpg",
+    "duração": "1h 44min",
+    "ano de lançamento": "2000",
+    "nota": "5"
+  },
+  {
+    "nome": "Ainda Estou Aqui",
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/0/0a/I'm_Still_Here_(2024_film)_poster.jpg",
+    "duração": "2h 17min",
+    "ano de lançamento": "2024",
+    "nota": "5"
+  },
+  {
+    "nome": "Central do Brasil",
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/1/12/Central-do-brasil-poster04.jpg",
+    "duração": "1h 53min",
+    "ano de lançamento": "1998",
+    "nota": "4.5"
+  },
+  {
+    "nome": "Bacurau",
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/9/92/Bacurau_poster.jpg",
+    "duração": "2h 11min",
+    "ano de lançamento": "2019",
+    "nota": "4"
+  }
+]

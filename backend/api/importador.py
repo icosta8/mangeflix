@@ -43,14 +43,18 @@ def converter(item):
 
 
 def importar(modelo_filme, dados):
-    """Cria ou atualiza os filmes. Retorna (criados, atualizados)."""
+    """Sincroniza o banco com o JSON: cria ou atualiza os filmes da lista e
+    remove os que não estão mais nela. Retorna (criados, atualizados, removidos)."""
     criados = atualizados = 0
+    titulos = []
     for item in dados:
         campos = converter(item)
         titulo = campos.pop('titulo')
+        titulos.append(titulo)
         _, criado = modelo_filme.objects.update_or_create(titulo=titulo, defaults=campos)
         if criado:
             criados += 1
         else:
             atualizados += 1
-    return criados, atualizados
+    removidos, _ = modelo_filme.objects.exclude(titulo__in=titulos).delete()
+    return criados, atualizados, removidos

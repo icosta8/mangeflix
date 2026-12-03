@@ -23,8 +23,9 @@ class Command(BaseCommand):
         except Exception as erro:  # rede indisponível, JSON inválido etc.
             raise CommandError(f'Não foi possível ler o JSON: {erro}') from erro
 
-        criados, atualizados = importador.importar(Filme, dados)
+        criados, atualizados, removidos = importador.importar(Filme, dados)
         self.stdout.write(self.style.SUCCESS(
-            f'Importação concluída: {criados} criado(s), {atualizados} atualizado(s). '
+            f'Importação concluída: {criados} criado(s), {atualizados} atualizado(s), '
+            f'{removidos} removido(s). '
             f'Total no banco: {Filme.objects.count()}.'
         ))

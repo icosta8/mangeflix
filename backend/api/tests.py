@@ -51,14 +51,21 @@ class TokenEFilmesTests(APITestCase):
         call_command('importar_filmes', verbosity=0)
 
     def test_importacao_dos_filmes(self):
-        self.assertEqual(Filme.objects.count(), 7)
-        chihiro = Filme.objects.get(titulo='A Viagem de Chihiro')
-        self.assertEqual(chihiro.ano, 2004)
-        self.assertEqual(chihiro.duracao, '2 horas')
+        self.assertEqual(Filme.objects.count(), 10)
+        filme = Filme.objects.get(titulo='A Ilha do Medo')
+        self.assertEqual(filme.ano, 2010)
+        self.assertEqual(filme.duracao, '2h 18min')
 
     def test_importacao_nao_duplica(self):
         call_command('importar_filmes', verbosity=0)
-        self.assertEqual(Filme.objects.count(), 7)
+        self.assertEqual(Filme.objects.count(), 10)
+
+    def test_importacao_remove_filmes_fora_da_lista(self):
+        Filme.objects.create(titulo='Filme Antigo', imagem='https://exemplo.com/p.jpg',
+                             duracao='1h', ano=2000, nota=3)
+        call_command('importar_filmes', verbosity=0)
+        self.assertFalse(Filme.objects.filter(titulo='Filme Antigo').exists())
+        self.assertEqual(Filme.objects.count(), 10)
 
     def test_login_retorna_jwt(self):
         resposta = self.client.post(TOKEN_URL, {'username': 'joao', 'password': 'SenhaForte#2026'}, format='json')
@@ -81,7 +88,7 @@ class TokenEFilmesTests(APITestCase):
         self.client.credentials(HTTP_AUTHORIZATION=f'Bearer {token}')
         resposta = self.client.get(FILMES_URL)
         self.assertEqual(resposta.status_code, status.HTTP_200_OK)
-        self.assertEqual(len(resposta.data), 7)
+        self.assertEqual(len(resposta.data), 10)
         self.assertEqual(
             set(resposta.data[0].keys()), {'id', 'titulo', 'imagem', 'duracao', 'ano', 'nota'}
         )

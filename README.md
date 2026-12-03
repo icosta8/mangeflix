@@ -13,7 +13,7 @@ mangeflix/
 ├── backend/          API Django REST Framework
 │   ├── config/       settings.py e urls.py do projeto
 │   └── api/          models, serializers, views, urls, importador e testes
-├── app/              Aplicativo Flutter
+├── mobile/           Aplicativo Flutter (mobile)
 │   └── lib/
 │       ├── config/   URL da API
 │       ├── models/   classe Filme
@@ -50,7 +50,7 @@ python manage.py runserver 0.0.0.0:8000
 **App Flutter** (em outro terminal):
 
 ```powershell
-cd app
+cd mobile
 flutter pub get
 flutter run                     # emulador Android usa http://10.0.2.2:8000 automaticamente
 # celular físico: flutter run --dart-define=API_URL=http://<IP-do-PC>:8000
@@ -74,7 +74,7 @@ O backend está pronto para o Railway (`backend/Procfile`): a cada deploy ele ro
 `backend/frontend/`. Depois de mudar o código do app, gere e copie o build de novo:
 
 ```powershell
-cd app
+cd mobile
 flutter build web --release
 Remove-Item -Recurse -Force ..\backend\frontend; Copy-Item -Recurse build\web ..\backend\frontend
 ```

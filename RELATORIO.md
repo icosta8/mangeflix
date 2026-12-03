@@ -273,11 +273,11 @@ Também é possível testar pelo navegador na interface do DRF (`http://127.0.0.
 
 ```powershell
 flutter create --org br.senai.mangeflix --project-name mange_flix app
-cd app
+cd mobile
 flutter pub add http
 ```
 
-### 3.2 Organização do código (`app/lib`)
+### 3.2 Organização do código (`mobile/lib`)
 
 | Pasta / arquivo | Responsabilidade |
 |---|---|
@@ -394,7 +394,7 @@ python manage.py importar_filmes
 python manage.py runserver 0.0.0.0:8000
 
 # Terminal 2 – app
-cd app
+cd mobile
 flutter pub get
 flutter run
 ```
